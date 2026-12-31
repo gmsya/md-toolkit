@@ -428,9 +428,9 @@ var _hmt = _hmt || [];
     </div>
     <!-- upd:begin 由 scripts/sync-site-updates.js 从 CHANGELOG.md 生成,别手改 -->
     <ul class="upd reveal">
+      <li><span class="v">0.5.6</span><div><b>长文档里边改边看更跟手了：预览只更新改动的那几块，屏幕外的代码高亮和图表不再陪跑。</b><div class="upd-group"><span class="upd-tag misc">优化</span><ul class="upd-items"><li>所见即所得预览改为块级增量更新：敲一个字只换改动的那一块，没动的段落原样保留，代码高亮、图表、表格列宽和折叠状态都不被重算；标题、引用定义、脚注这类牵一发动全身的改动仍整篇刷新，保证编号和链接不错位</li><li>代码高亮与 mermaid 图表滚动到视口附近才渲染，长文打开只付首屏的代价</li><li>公式排版结果按内容缓存，整篇重渲时同一公式不再重新排版</li><li>所见即所得里长表格滚动时表头钉在工具条下方，滚到表中间也看得到列名；滚出表格后表头随之离场</li><li>所见即所得表格支持合并单元格：同 row 拖选多格点「合并单元格」，合并格可再拆分；跨列状态存成紧贴表格上方的注释，源码仍是管道表格，预览、导出与站点展示一致</li><li>复制出去的纯文本标题按级带 `#` 前缀：Excel/WPS 这类只认纯文本的软件里标题不再混进正文，粘回 Markdown 编辑器还能还原成标题</li></ul></div><div class="upd-group"><span class="upd-tag fix">修复</span><ul class="upd-items"><li>所见即所得里给表格列设对齐后，写回不再退化成整段 HTML，仍是管道表格且保留 `:---:` 对齐分隔</li></ul></div></div></li>
       <li><span class="v">0.5.5</span><div><b>修掉一批编辑与生成时误改原稿的问题，打开文档也更快了。</b><div class="upd-group"><span class="upd-tag fix">修复</span><ul class="upd-items"><li>生成静态站点不再误删源文件夹里自带的网页文件</li><li>格式化文档不再改动文档头部，Windows 换行的文档也不再多出空行</li><li>所见即所得里编辑原生 HTML 块后不再丢掉外层标签</li><li>正文链接指向工作区外时在 Windows 上也会被拦下</li><li>打开工作区外的单个 Markdown，预览里的本地图片正常显示</li></ul></div><div class="upd-group"><span class="upd-tag misc">优化</span><ul class="upd-items"><li>打开 Markdown 的首次显示更快</li></ul></div></div></li>
       <li><span class="v">0.5.4</span><div><b>画板补上旋转后的缩放，四边中点的手柄也点得到了。</b><div class="upd-group"><span class="upd-tag add">新增</span><ul class="upd-items"><li>旋转过的图形可以拖手柄改大小</li></ul></div><div class="upd-group"><span class="upd-tag fix">修复</span><ul class="upd-items"><li>图形四边中点的手柄不再被连线锚点挡住</li></ul></div></div></li>
-      <li><span class="v">0.5.3</span><div><b>公式能边改边看效果，表格列宽也能拖了。</b><div class="upd-group"><span class="upd-tag add">新增</span><ul class="upd-items"><li>公式源码胶囊带实时预览：输入即时排版，语法有误就地提示</li><li>表格列宽可拖拽：松手即记在表格上一行的注释里，重开原样还原（标准 Markdown，别的编辑器忽略这行）</li></ul></div></div></li>
     </ul>
     <!-- upd:end -->
     <p class="upd-more reveal"><a href="changelog.html">查看全部更新日志 →</a></p>
